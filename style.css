@@ -1,0 +1,516 @@
+/* ----- GENERAL STYLING ----- */
+#container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* ----- PRODUCT CARD ----- */
+#container div {
+    background: #fff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    text-align: center;
+}
+
+#container div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* ----- IMAGE ----- */
+.imge {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* ----- TEXT ----- */
+.ahmed {
+    color: #4d4c4c;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.price {
+    color: #28a745;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.category {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+hr {
+    margin: 10px 0;
+}
+
+/* ----- BUTTON ----- */
+button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+/* navbar */
+/* ----- NAVBAR GENERAL STYLE ----- */
+.navbar {
+    padding: 15px 20px;
+    background: rgb(240, 239, 239) !important;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    position: fixed;
+    z-index: 1000;
+}
+
+/* ----- BRAND ----- */
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0d6efd !important;
+    letter-spacing: 1px;
+}
+
+/* ----- NAV LINKS ----- */
+.navbar-nav .nav-link {
+    font-size: 17px;
+    padding: 10px 15px;
+    color: #333 !important;
+    transition: 0.3s;
+    border-radius: 6px;
+}
+
+.navbar-nav .nav-link:hover {
+    background: #f0f4ff;
+    color: #0d6efd !important;
+}
+
+.nav-link.active {
+    font-weight: bold;
+    background: #e7f0ff;
+    color: #0d6efd !important;
+    border-radius: 6px;
+}
+
+/* ----- DISABLED LINK ----- */
+.nav-link.disabled {
+    color: #999 !important;
+}
+
+/* ----- SEARCH INPUT ----- */
+.form-control {
+    box-shadow: none !important;
+        transition: all .5s ease ;
+}
+
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 5px rgba(13,110,253,0.4) !important;
+        border-radius: 10px;
+        width: 200px;
+        transition: all .5s ease ;
+}
+
+/* ----- SEARCH BUTTON ----- */
+.btn-outline-success {
+    border-radius: 6px;
+    font-weight: 500;
+    padding: 6px 15px;
+    transition: 0.3s;
+}
+
+.btn-outline-success:hover {
+    background: #198754;
+    color: #fff;
+}
+
+/* ----- TOGGLER BUTTON (Mobile) ----- */
+.navbar-toggler {
+    border-radius: 6px;
+    padding: 8px 10px;
+    border-color: #888;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0.4);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* تنسيق الفلاتر */
+.filters {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 20px;
+  
+}
+
+.filters label {
+  font-weight: bold;
+}
+
+.filters select,
+.filters input {
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 250px;
+}
+
+/* تنسيق عرض المنتجات */
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.products-container div {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+}
+
+.products-container img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.products-container h3 {
+  margin: 10px 0 5px;
+  font-size: 1.1em;
+}
+
+.products-container p {
+  margin: 3px 0;
+}
+/* تنسيق الفلاتر مع ألوان جميلة */
+.filters {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.filters label {
+  font-weight: bold;
+  color: #333;
+}
+
+/* Dropdown للتصنيف */
+#categoryFilter {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: #f0f4f8;
+  color: #333;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#categoryFilter:hover {
+  background-color: #d0e6ff;
+  border-color: #3399ff;
+}
+
+/* Input السعر */
+#priceFilter {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: #f9f0ff;
+  color: #333;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+#priceFilter:focus {
+  background-color: #f0d0ff;
+  border-color: #aa33ff;
+  outline: none;
+}
+
+/* تصميم عرض المنتجات */
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.products-container div {
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+.products-container div:hover {
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transform: translateY(-3px);
+}
+
+.products-container img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.products-container h3 {
+  margin: 10px 0 5px;
+  font-size: 1.1em;
+  color: #222;
+}
+
+.products-container p {
+  margin: 3px 0;
+  color: #555;
+}
+
+
+
+
+
+
+.box-icon {
+
+padding: 0px 20px;
+gap: 10px;
+font-size: 25px;
+}
+
+
+.box-icon .icon a{
+position: relative;
+}
+/* .box-icon .icon{
+  width: max-content;
+  height: max-content;
+}
+.box-icon .icon a::before{
+  content: "0";
+  width: 15px;
+  height: 15px;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  background-color: #ff5959;
+  color: white;
+  top: 0px;
+  right: 0px;
+  border-radius: 50%;
+}
+
+ */
+
+
+
+.cart-link {
+    position: relative;
+}
+
+.cart-link .count {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background: red;
+    color: #fff;
+    font-size: 12px;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+body.light {
+  background: #f8f9fa;
+  color: black;
+}
+body.dark {
+  background: black;
+  color: white;
+}
+
+body.dark .navbar {
+  background: rgb(19, 18, 18);
+  color: white;
+}
+body.dark .nav-links a {
+  color: white;
+}
+
+body.dark .logo {
+  color: white;
+}
+
+body.dark .search-bar {
+  background-color: #222;
+}
+
+body.dark .search-bar input {
+  color: white;
+}
+
+body.dark .search-bar button {
+  color: white;
+}
+body.dark .nav-icons .icon {
+  color: white;
+}
+
+body.dark .products-grids .products-cards {
+  color: white;
+  background-color: #222;
+}
+body.dark .container .page-title {
+  color: white;
+}
+
+body.dark .filters .filter-group .filter-select {
+  color: white;
+  background-color: #222;
+  border: 1px solid rgb(101, 95, 95);
+}
+
+body.dark .products-cards .products-categorys {
+  color: white;
+}
+body.dark .products-cards .product-title {
+  color: white;
+}
+body.dark .products-cards .product-description {
+  color: rgb(192, 174, 174);
+}
+body.dark .products-cards .products-prices {
+  color: rgb(214, 208, 208);
+}
+
+body.dark .products-cards .wishlist-btn {
+  color: rgb(192, 174, 174);
+  background-color: #222;
+}
+
+body.dark .products-cards .add-to-cart {
+  color: rgb(192, 174, 174);
+  background-color: #222;
+  border: 1px solid #3498db;
+}
+body.dark nav{
+    background: rgb(19, 18, 18) !important;
+  color: white ;
+}
+body.dark nav input{
+    background: rgb(19, 18, 18) !important;
+  color: white  !important;
+}
+body.dark div .cart{
+    background: rgb(19, 18, 18) !important;
+  color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.loader {
+    width: 48px;
+    height: 48px;
+    border: 5px solid #FFF;
+    border-bottom-color: #FF3D00;
+    border-radius: 50%;
+    margin: auto;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+    display: inline-block;
+  }
+
+    @keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+    } 
